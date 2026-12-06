@@ -13,22 +13,16 @@ Messaging & Data	Apache Kafka, ActiveMQ, PostgreSQL, Oracle, MySQL, MongoDB, Cas
 Cloud & DevOps	AWS (EKS, ECS, Lambda, S3, RDS), GCP (GKE, Cloud Run, Cloud SQL), Docker, Kubernetes, Terraform, Jenkins, GitHub Actions
 Testing & Quality	JUnit, Mockito, Cucumber, Jest, SonarQube, JMeter, TDD
 Observability	Splunk, Prometheus, Grafana, CloudWatch
+
 🚀 What I Work On
 Event-driven microservices with Apache Kafka and Spring Boot
 Resilience patterns: retries with backoff, circuit breakers, bulkheads, idempotency
 Containerized deployments on Kubernetes (GKE, EKS) and serverless platforms
 Secure APIs using OAuth2/OIDC and Spring Security
 CI/CD automation, monitoring, and production support
-📌 Featured Projects
 
-Replace the placeholders below with links to your own public repositories.
-
-Project name: One line on what it does and the tech used (e.g., Spring Boot + Kafka event-driven order service).
-Project name: One line on what it does and the tech used (e.g., OAuth2/JWT authentication service).
-Project name: One line on what it does and the tech used (e.g., Terraform setup for a Kubernetes cluster).
 🎓 Education
 M.S. in Computer Science, Kennesaw State University
 B.S. in Computer Science, Centurion University
 📫 Let's Connect
-LinkedIn: anirudh-k-3899a7224
 Email: Kolliparaanirudh1920@gmail.com
